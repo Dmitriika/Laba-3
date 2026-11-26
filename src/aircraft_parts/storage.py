@@ -2,8 +2,7 @@ import json
 
 from aircraft_parts.models import AircraftPart, PartStatus
 
-from aircraft_parts.expections import CorruptedFileError, InvalidEntityError, UnsupportedFormatVersionError, \
-    DuplicateIdError
+from aircraft_parts.expections import CorruptedFileError, InvalidEntityError, UnsupportedFormatVersionError,DuplicateIdError
 
 from aircraft_parts.constants import FORMAT_VERSION, SUPPORTED_VERSIONS
 
